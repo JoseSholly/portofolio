@@ -1,7 +1,7 @@
 /*
   Every word and link on the page lives here, so the owner can update
   contact details without touching components.
-  TODO before launch: whatsapp number, email, and confirm facebook / x URLs.
+  TODO before launch: whatsapp number, and confirm the facebook URL.
 */
 export const site = {
   name: "Pace Pills",
@@ -9,15 +9,15 @@ export const site = {
   url: "https://pacepills.vercel.app",
   title: "Pace Pills · Short-form people finish watching",
   description:
-    "Victor runs Pace Pills, a bite-sized tech tips brand, and edits podcast and classroom recordings into vertical clips that hold attention.",
+    "Victor runs Pace Pills, a bite-sized tech tips channel, and edits high-retention Shorts, Reels and TikToks for creators, founders and brands.",
 }
 
 export const contact = [
   { label: "WhatsApp", handle: "Message me", href: "https://wa.me/0000000000" }, // TODO: real number, digits only
-  { label: "Email", handle: "hello@example.com", href: "mailto:hello@example.com" }, // TODO: real address
+  { label: "Email", handle: "paceclipsmedia@gmail.com", href: "mailto:paceclipsmedia@gmail.com" },
   { label: "YouTube", handle: "@pacepills", href: "https://www.youtube.com/@pacepills" },
   { label: "Facebook", handle: "Pace Pills", href: "https://www.facebook.com/pacepills" }, // TODO: confirm URL
-  { label: "X", handle: "@pacepills", href: "https://x.com/pacepills" }, // TODO: confirm handle
+  { label: "X", handle: "@nutritious_sup", href: "https://x.com/nutritious_sup" },
 ]
 
 /* Placeholder cover designs: swap for real thumbnails in public/assets/covers. */
@@ -60,15 +60,39 @@ export const standards = [
 
 export const services = [
   {
-    who: "Podcasters and educators",
-    offer: "Two custom Shorts from every episode",
-    items: ["Hook found in your full episode", "Vertical framing that respects safe zones", "Captions timed word by word", "Fast turnaround"],
+    name: "High-retention short-form editing",
+    who: "For creators, founders and brands",
+    offer: "Scroll-stopping Shorts and Reels from any footage",
+    items: [
+      "Talking-head, YouTube, business or lifestyle footage, cut for retention",
+      "A visual hook at 0:00, tight pacing and keyframed motion",
+      "9:16 safe-zone framing with bold Montserrat ExtraBold captions",
+      "Audio levelled to −14 LUFS, and a fast turnaround",
+    ],
+    cta: "Book an edit",
+  },
+  {
+    name: "Podcast and long-form repurposing",
+    who: "For podcasters and educators",
+    offer: "Two custom Shorts from every full episode",
+    items: [
+      "The strongest moments pulled from your raw 16:9 episode",
+      "Vertical framing that follows the speaker and clears the app's buttons",
+      "Word-by-word captions, backdrops and punch-in zooms",
+      "Ready-to-post 1080p files, delivered on schedule",
+    ],
     cta: "Send me an episode",
   },
   {
-    who: "Tech brands and apps",
-    offer: "Native 25-second faceless tutorials",
-    items: ["Screen-led walkthrough of your product", "For Mac, Windows and Android users", "In the Pace Pills style, not an ad", "Ready for YouTube, Facebook and X"],
+    name: "Native tech tutorials",
+    who: "Pace Pills brand collaborations",
+    offer: "25-second faceless walkthroughs",
+    items: [
+      "A screen-led walkthrough of your app, software or AI tool",
+      "Made for Mac, Windows and Android users",
+      "Scripted with my 3-anchor retention method, not a boring ad",
+      "Published on YouTube Shorts, Facebook Reels and X",
+    ],
     cta: "Pitch a tutorial",
   },
 ]
