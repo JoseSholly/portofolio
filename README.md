@@ -32,7 +32,7 @@ Open http://localhost:3000.
 ## Deploy on Vercel
 
 1. In Vercel, choose **Add New → Project** and import this repository.
-2. Vercel detects Next.js automatically. Keep the default settings and click **Deploy**.
+2. `vercel.json` pins the framework to Next.js. In **Settings → Build and Deployment**, make sure **Framework Preset** is **Next.js** and no Output Directory override is set, then click **Deploy**.
 3. Every push to `main` redeploys.
 
 ## Design skill
