@@ -26,7 +26,6 @@ Open http://localhost:3000.
 
 ## Before going live
 
-- **Contact details:** in `content/site.ts`, replace the placeholder WhatsApp number and confirm the Facebook link (marked `TODO`).
 - **Covers:** the five covers in `public/assets/covers/` are placeholder designs. Drop in real thumbnails (PNG, JPG or WebP all work) and update the `covers` list in `content/site.ts`.
 
 ## Deploy on Vercel

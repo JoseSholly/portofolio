@@ -1,22 +1,21 @@
 /*
   Every word and link on the page lives here, so the owner can update
   contact details without touching components.
-  TODO before launch: whatsapp number, and confirm the facebook URL.
 */
 export const site = {
   name: "Pace Pills",
   person: "Victor",
-  url: "https://pacepills.vercel.app",
+  url: "https://portofolio-maravel.vercel.app", // change if a custom domain is added
   title: "Pace Pills · Short-form people finish watching",
   description:
     "Victor runs Pace Pills, a bite-sized tech tips channel, and edits high-retention Shorts, Reels and TikToks for creators, founders and brands.",
 }
 
 export const contact = [
-  { label: "WhatsApp", handle: "Message me", href: "https://wa.me/0000000000" }, // TODO: real number, digits only
+  { label: "WhatsApp", handle: "+234 905 928 8541", href: "https://wa.me/2349059288541" },
   { label: "Email", handle: "paceclipsmedia@gmail.com", href: "mailto:paceclipsmedia@gmail.com" },
   { label: "YouTube", handle: "@pacepills", href: "https://www.youtube.com/@pacepills" },
-  { label: "Facebook", handle: "Pace Pills", href: "https://www.facebook.com/pacepills" }, // TODO: confirm URL
+  { label: "Facebook", handle: "Pace Pills", href: "https://www.facebook.com/share/194LYxDaPf/" },
   { label: "X", handle: "@nutritious_sup", href: "https://x.com/nutritious_sup" },
 ]
 
